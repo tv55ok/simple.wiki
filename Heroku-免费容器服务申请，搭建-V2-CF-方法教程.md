@@ -1,4 +1,4 @@
-
+``
 Heroku 是一个支持多种编程语言的云平台即服务，并且提供免费的容器服务（美国、欧洲节点），本文就以免费容器为例，搭建 V2 并配置 CF 加速，你懂得！
 
 注意：Heroku 有滥用危险，后果可能就是封禁账号哦！
@@ -28,7 +28,7 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 
 
 
- 
+
 
  
 
@@ -65,8 +65,7 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 3、接着复制下方代码，并添加进去！注意把下面的中文替换成你之前在Domains项看见的那个域名前缀：
 
 复制代码
-
-addEventListener(
+`addEventListener(
   "fetch",event => {
      let url=new URL(event.request.url);
      url.hostname="你的heroku域名.herokuapp.com";
@@ -75,7 +74,7 @@ addEventListener(
        fetch(request)
      )
   }
-)
+)`
 
 复制代码
 
