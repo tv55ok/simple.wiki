@@ -5,8 +5,7 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 
 一、配置Heroku
 1、首先注册Heroku账号，点击通过 https://dashboard.heroku.com 注册一个账号，注册时候不能使用QQ邮箱：
-
-
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225322234-1361479730.png)
 
  
 
