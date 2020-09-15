@@ -66,16 +66,16 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 
 复制代码
 
-`addEventListener(
-  "fetch",event => {
-     let url=new URL(event.request.url);
-     url.hostname="你的heroku域名.herokuapp.com";
-     let request=new Request(url,event.request);
-     event. respondWith(
-       fetch(request)
-     )
-  }
-)`
+`> addEventListener(
+>   "fetch",event => {
+>      let url=new URL(event.request.url);
+>      url.hostname="你的heroku域名.herokuapp.com";
+>      let request=new Request(url,event.request);
+>      event. respondWith(
+>        fetch(request)
+>      )
+>   }
+> )`
 
 复制代码
 
