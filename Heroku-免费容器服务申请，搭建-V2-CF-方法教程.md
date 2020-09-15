@@ -45,9 +45,12 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 二、配置CloudFlare反向代理
 1、首先登陆CloudFlare官网，然后点击 右侧的 Workers ：
 
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225403899-1690163716.png)
 
 
 2、接着点击创建 Workers ：
+
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225432966-1111581748.png)
 
  
 
@@ -62,19 +65,19 @@ Heroku 是一个支持多种编程语言的云平台即服务，并且提供免�
 3、接着复制下方代码，并添加进去！注意把下面的中文替换成你之前在Domains项看见的那个域名前缀：
 
 复制代码
-addEventListener(
-  "fetch",event => {
-     let url=new URL(event.request.url);
-     url.hostname="你的heroku域名.herokuapp.com";
-     let request=new Request(url,event.request);
-     event. respondWith(
-       fetch(request)
-     )
-  }
-)
+**addEventListener(**
+  **"fetch",event => {**
+     **let url=new URL(event.request.url);**
+     **url.hostname="你的heroku域名.herokuapp.com";**
+     **let request=new Request(url,event.request);**
+     **event. respondWith(**
+       **fetch(request)**
+     **)**
+  **}**
+**)**
 复制代码
 
-
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225442552-681864788.png)
  
 
  
@@ -84,15 +87,17 @@ addEventListener(
 三、配置V2客户端
 1、配置客户端，请按照图片的要求设置，否则不能联网：
 
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225451392-1453325353.png)
 
+
+
+ 
 
  
 
- 
+2、测试是否生效！
 
-3、测试是否生效！我这里用的是笨牛网自选的IP，速度不是很好。如果有大佬有效果理想的，可以分享给我一个：
-
- 
+ ![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200817225500851-1829953283.png)
 
 
 
@@ -105,4 +110,6 @@ addEventListener(
 四、自选IP
 下载自选IP程序，然后windows系统运行即可，全自动化。
 
-https://huangenet.lanzoui.com/iJ98Hfnppdg
+**https://huangenet.lanzoui.com/iJ98Hfnppdg**
+
+![](https://img2020.cnblogs.com/blog/1783030/202008/1783030-20200815205747204-249709069.png)
